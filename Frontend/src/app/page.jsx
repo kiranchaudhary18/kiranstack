@@ -67,8 +67,8 @@ export default function Home() {
     fetchLeetcodeStats();
   }, []);
 
-  const resumeImage = "https://res.cloudinary.com/dnbayngfx/image/upload/v1776667022/Screenshot_2026-04-20_120134_bln0sx.png"
-  const resumeDownloadLink = "https://drive.google.com/uc?id=1SyWEguDMPf37I5Z5f7ZzSwtsGBDi6B3K&export=download"
+  const resumeImage = "https://res.cloudinary.com/dnbayngfx/image/upload/v1793456489/Screenshot_2026-10-31_195036_rtakqj.png"
+  const resumeDownloadLink = "https://drive.google.com/file/d/1BywynBpdDwRhdNWN8ECJlZDywPVF6JlW/view?usp=sharing"
   const homeProjects = [
     {
       id: 'mediconnect',

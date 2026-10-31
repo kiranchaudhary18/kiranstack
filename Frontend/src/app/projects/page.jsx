@@ -14,10 +14,10 @@ const projects = [
     description: 'Developed an automated retail checkout platform allowing users to scan items and pay securely via Razorpay. Features a secure RBAC system for exit verification and automated CI/CD deployments using Docker and AWS.',
     image: 'https://images.unsplash.com/photo-1578916171728-46686eac8d58?w=500&h=300&fit=crop',
     tech: ['Next.js', 'Django', 'PostgreSQL', 'AWS EC2', 'Docker', 'Razorpay'],
-    liveUrl: 'https://dmartselfcheckout.duckdns.org',
+    liveUrl: 'https://dmartselfcheckout.duckdns.org/login',
     codeUrl: 'https://github.com/kiranchaudhary18/DMart-Self-Checkout-Smart-Exit-System',
-    apiDocsUrl: '',
-    demoVideoUrl: ''
+    apiDocsUrl: 'https://documenter.getpostman.com/view/39216531/2sBYHQ12bh',
+    demoVideoUrl: 'https://www.youtube.com/watch?v=ZNOZfTkQ-CA'
   },
   {
     id: 'mediconnect',
