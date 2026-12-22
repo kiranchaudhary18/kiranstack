@@ -9,7 +9,7 @@ import { ExternalLink, Github, Youtube, BookOpen } from 'lucide-react'
 const projects = [
   {
     id: 'dmart-self-checkout',
-    title: 'DMart – Self Checkout & Smart Exit System',
+    title: ' Self Checkout & Smart Exit System',
     category: 'Full Stack',
     description: 'Developed an automated retail checkout platform allowing users to scan items and pay securely via Razorpay. Features a secure RBAC system for exit verification and automated CI/CD deployments using Docker and AWS.',
     image: 'https://images.unsplash.com/photo-1578916171728-46686eac8d58?w=500&h=300&fit=crop',
@@ -19,6 +19,16 @@ const projects = [
     apiDocsUrl: 'https://documenter.getpostman.com/view/39216531/2sBYHQ12bh',
     demoVideoUrl: 'https://www.youtube.com/watch?v=ZNOZfTkQ-CA'
   },
+  {
+  id: 'alphafit-gym-management',
+  title: 'AlphaFit – Gym Management & Membership Platform',
+  category: 'Full Stack',
+  description: 'Developed a complete gym management platform featuring secure user authentication, membership plans, trainer profiles, online payments via Razorpay, manual UPI payment verification, membership tracking, and an admin dashboard for managing members, payments, and gym content.',
+  image: 'https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500&h=300&fit=crop',
+  tech: ['Next.js','Node.js','Express.js','MongoDB','Mongoose','JWT','Cloudinary','Razorpay'],
+  liveUrl: 'https://alpha-fit-gym-ta8o.vercel.app/',
+  codeUrl: 'https://github.com/kiranchaudhary18/AlphaFit-GYM',
+},
   {
     id: 'mediconnect',
     title: 'MediConnect - HealthCare Platform',
