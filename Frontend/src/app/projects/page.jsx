@@ -29,6 +29,18 @@ const projects = [
   liveUrl: 'https://alpha-fit-gym-ta8o.vercel.app/',
   codeUrl: 'https://github.com/kiranchaudhary18/AlphaFit-GYM',
 },
+{
+    id: 'scamsniff',
+    title: 'ScamSniff — AI-Powered Job Scam Detection Platform',
+    category: 'AI + Full Stack',
+    description: 'A modern AI-powered platform that detects fraudulent job offers by analyzing raw text, PDF offer letters, and job URLs in real time. Features secure authentication, explainable AI, risk scoring, and interactive dashboards.',
+    image: 'https://res.cloudinary.com/dnbayngfx/image/upload/v1781374594/Screenshot_1366_h98jjg.png',
+    tech: ['React.js','Vite','NestJS','PostgreSQL','Python', 'RoBERTa','Logistic Regression','JWT','Vercel'],
+    liveUrl: 'https://hack-aarambh-movs.vercel.app/',
+    codeUrl: 'https://github.com/kiranchaudhary18/Hack-Aarambh',
+    apiDocsUrl: '',
+    demoVideoUrl: 'https://www.youtube.com/watch?v=Type4_jv7E4&t=7s'
+  },
   {
     id: 'mediconnect',
     title: 'MediConnect - HealthCare Platform',
@@ -76,18 +88,6 @@ const projects = [
     codeUrl: 'https://github.com/kiranchaudhary18/Ecommerce-app',
     apiDocsUrl: 'https://documenter.getpostman.com/view/39216531/2sBXVeFXoG',
     demoVideoUrl: 'https://www.youtube.com/watch?v=mya0k66Vm_0'
-  },
-  {
-    id: 'scamsniff',
-    title: 'ScamSniff — AI-Powered Job Scam Detection Platform',
-    category: 'AI + Full Stack',
-    description: 'A modern AI-powered platform that detects fraudulent job offers by analyzing raw text, PDF offer letters, and job URLs in real time. Features secure authentication, explainable AI, risk scoring, and interactive dashboards.',
-    image: 'https://res.cloudinary.com/dnbayngfx/image/upload/v1781374594/Screenshot_1366_h98jjg.png',
-    tech: ['React.js','Vite','NestJS','PostgreSQL','Python', 'RoBERTa','Logistic Regression','JWT','Vercel'],
-    liveUrl: 'https://hack-aarambh-movs.vercel.app/',
-    codeUrl: 'https://github.com/kiranchaudhary18/Hack-Aarambh',
-    apiDocsUrl: '',
-    demoVideoUrl: 'https://www.youtube.com/watch?v=Type4_jv7E4&t=7s'
   },
   {
     id: 'metaforge-ai',
