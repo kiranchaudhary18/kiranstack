@@ -8,6 +8,16 @@ import { ExternalLink, Github, Youtube, BookOpen } from 'lucide-react'
 
 const projects = [
   {
+  id: 'aureva-furniture-living',
+  title: 'AUREVA – Luxury Furniture & 3D Home Platform',
+  category: 'Full Stack',
+    description: 'Built a full-stack furniture e-commerce platform featuring an interactive 3D Home Walkthrough (human avatar, collision, door opening & live furniture move/rotate), AI Room Studio, guest-to-account cart/wishlist sync, Razorpay payments, Cloudinary uploads, and automated email alerts.',
+  image: 'https://res.cloudinary.com/dnbayngfx/image/upload/v1798229869/Screenshot_2026-12-26_014658_dtfpu3.png', // Apna homepage/3D home screenshot ya Unsplash URL yahan daalna
+  tech: ['React', 'Vite', 'Three.js', 'Tailwind CSS', 'Node.js', 'Express.js', 'MongoDB', 'Mongoose', 'JWT', 'Cloudinary', 'Razorpay', 'AI'],
+  liveUrl: 'https://aureva-fwcq.vercel.app/',
+  codeUrl: 'https://github.com/kiranchaudhary18/AUREVA',
+},
+  {
     id: 'dmart-self-checkout',
     title: ' Self Checkout & Smart Exit System',
     category: 'Full Stack',
