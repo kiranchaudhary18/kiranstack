@@ -30,6 +30,18 @@ const projects = [
     demoVideoUrl: 'https://www.youtube.com/watch?v=ZNOZfTkQ-CA'
   },
   {
+    id: 'scamsniff',
+    title: 'ScamSniff — AI-Powered Job Scam Detection Platform',
+    category: 'AI + Full Stack',
+    description: 'A modern AI-powered platform that detects fraudulent job offers by analyzing raw text, PDF offer letters, and job URLs in real time. Features secure authentication, explainable AI, risk scoring, and interactive dashboards.',
+    image: 'https://res.cloudinary.com/dnbayngfx/image/upload/v1781374594/Screenshot_1366_h98jjg.png',
+    tech: ['React.js','Vite','NestJS','PostgreSQL','Python', 'RoBERTa','Logistic Regression','JWT','Vercel'],
+    liveUrl: 'https://hack-aarambh-movs.vercel.app/',
+    codeUrl: 'https://github.com/kiranchaudhary18/Hack-Aarambh',
+    apiDocsUrl: '',
+    demoVideoUrl: 'https://www.youtube.com/watch?v=Type4_jv7E4&t=7s'
+  },
+  {
   id: 'alphafit-gym-management',
   title: 'AlphaFit – Gym Management & Membership Platform',
   category: 'Full Stack',
@@ -75,6 +87,18 @@ const projects = [
     apiDocsUrl: 'https://documenter.getpostman.com/view/39216531/2sBXc8nhpT',
     demoVideoUrl: 'https://www.youtube.com/watch?v=fxHiUyQCfhA'
   },
+  {
+  id: 'careerpilot-ai',
+  title: 'CareerPilot AI — Agentic AI Career Development Platform',
+  category: 'AI + Full Stack',
+  description: 'An intelligent AI-powered career development platform that helps users analyze and improve their resumes, discover relevant job opportunities, and prepare for interviews. Features LLM-powered resume analysis, semantic job matching, RAG-based knowledge assistance, an adaptive AI mock interview agent, personalized career roadmaps, and an AI career mentor powered by LangGraph and LLMs.',
+  image: '',
+  tech: ['Next.js','React.js','Python','FastAPI','PostgreSQL','pgvector','SQLAlchemy','LangGraph',
+    'Groq API','Gemini API','JWT Authentication',
+    'Alembic','REST APIs'],
+  liveUrl: 'https://careerpilot-ai-two-theta.vercel.app/',
+  codeUrl: 'https://github.com/kiranchaudhary18/careerpilot-ai',
+},
   {
     id: 'tattoos',
     title: 'Tattoos_studio_website',
@@ -196,18 +220,6 @@ const projects = [
     demoVideoUrl: '#'
   },
   {
-    id: 'memegen',
-    title: 'Meme-generator',
-    category: 'Other',
-    description: 'A meme generator that lets users upload or choose images, customize text styles, and download memes instantly.',
-    image: 'https://res.cloudinary.com/dnbayngfx/image/upload/v1767985896/Screenshot_2026-01-10_004226_l5btua.png',
-    tech: ['React', 'REST API', 'Gemini API'],
-    liveUrl: 'https://meme-generator-pi-sepia.vercel.app/',
-    codeUrl: 'https://github.com/kiranchaudhary18/Meme-generator',
-    apiDocsUrl: '#',
-    demoVideoUrl: '#'
-  },
-  {
     id: 'youplayx',
     title: 'YouPlayX',
     category: 'Other',
@@ -215,18 +227,6 @@ const projects = [
     image: 'https://res.cloudinary.com/dnbayngfx/image/upload/v1753941530/Y19wYWQsd18yMDAsaF8zMDA_2_a1bkss.png',
     tech: ['React', 'REST API', 'Express'],
     liveUrl: 'https://youtube-com-1.onrender.com/',
-    codeUrl: 'https://github.com/kiranchaudhary18/youtube.com',
-    apiDocsUrl: '#',
-    demoVideoUrl: '#'
-  },
-  {
-    id: 'cartoonnetwork',
-    title: 'Cartoon NetWork',
-    category: 'Other',
-    description: 'A fun and interactive website clone of the Cartoon Network homepage, built purely with HTML and CSS.',
-    image: 'https://res.cloudinary.com/dnbayngfx/image/upload/v1753954396/cartton_evgbvg_1_i43ioq.png',
-    tech: ['HTML', 'CSS'],
-    liveUrl: 'https://cartoon-website-1.netlify.app/',
     codeUrl: 'https://github.com/kiranchaudhary18/youtube.com',
     apiDocsUrl: '#',
     demoVideoUrl: '#'
