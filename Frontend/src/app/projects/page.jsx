@@ -50,19 +50,18 @@ const projects = [
   tech: ['Next.js','Node.js','Express.js','MongoDB','Mongoose','JWT','Cloudinary','Razorpay'],
   liveUrl: 'https://alpha-fit-gym-ta8o.vercel.app/',
   codeUrl: 'https://github.com/kiranchaudhary18/AlphaFit-GYM',
+}, {
+  id: 'careerpilot-ai',
+  title: 'CareerPilot AI — Agentic AI Career Development Platform',
+  category: 'AI + Full Stack',
+  description: 'An intelligent AI-powered career development platform that helps users analyze and improve their resumes, discover relevant job opportunities, and prepare for interviews. Features LLM-powered resume analysis, semantic job matching, RAG-based knowledge assistance, an adaptive AI mock interview agent, personalized career roadmaps, and an AI career mentor powered by LangGraph and LLMs.',
+  image: 'https://res.cloudinary.com/dnbayngfx/image/upload/v1798624279/Screenshot_2026-12-30_152034_f3pcxt.png',
+  tech: ['Next.js','React.js','Python','FastAPI','PostgreSQL','pgvector','SQLAlchemy','LangGraph',
+    'Groq API','Gemini API','JWT Authentication',
+    'Alembic','REST APIs'],
+  liveUrl: 'https://careerpilot-ai-two-theta.vercel.app/',
+  codeUrl: 'https://github.com/kiranchaudhary18/careerpilot-ai',
 },
-{
-    id: 'scamsniff',
-    title: 'ScamSniff — AI-Powered Job Scam Detection Platform',
-    category: 'AI + Full Stack',
-    description: 'A modern AI-powered platform that detects fraudulent job offers by analyzing raw text, PDF offer letters, and job URLs in real time. Features secure authentication, explainable AI, risk scoring, and interactive dashboards.',
-    image: 'https://res.cloudinary.com/dnbayngfx/image/upload/v1781374594/Screenshot_1366_h98jjg.png',
-    tech: ['React.js','Vite','NestJS','PostgreSQL','Python', 'RoBERTa','Logistic Regression','JWT','Vercel'],
-    liveUrl: 'https://hack-aarambh-movs.vercel.app/',
-    codeUrl: 'https://github.com/kiranchaudhary18/Hack-Aarambh',
-    apiDocsUrl: '',
-    demoVideoUrl: 'https://www.youtube.com/watch?v=Type4_jv7E4&t=7s'
-  },
   {
     id: 'mediconnect',
     title: 'MediConnect - HealthCare Platform',
@@ -87,18 +86,7 @@ const projects = [
     apiDocsUrl: 'https://documenter.getpostman.com/view/39216531/2sBXc8nhpT',
     demoVideoUrl: 'https://www.youtube.com/watch?v=fxHiUyQCfhA'
   },
-  {
-  id: 'careerpilot-ai',
-  title: 'CareerPilot AI — Agentic AI Career Development Platform',
-  category: 'AI + Full Stack',
-  description: 'An intelligent AI-powered career development platform that helps users analyze and improve their resumes, discover relevant job opportunities, and prepare for interviews. Features LLM-powered resume analysis, semantic job matching, RAG-based knowledge assistance, an adaptive AI mock interview agent, personalized career roadmaps, and an AI career mentor powered by LangGraph and LLMs.',
-  image: '',
-  tech: ['Next.js','React.js','Python','FastAPI','PostgreSQL','pgvector','SQLAlchemy','LangGraph',
-    'Groq API','Gemini API','JWT Authentication',
-    'Alembic','REST APIs'],
-  liveUrl: 'https://careerpilot-ai-two-theta.vercel.app/',
-  codeUrl: 'https://github.com/kiranchaudhary18/careerpilot-ai',
-},
+ 
   {
     id: 'tattoos',
     title: 'Tattoos_studio_website',
